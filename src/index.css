@@ -1,0 +1,48 @@
+:root {
+  --color-bg: #1a0533;
+  --color-bg-dark: #0d0119;
+  --color-orange: #f5a623;
+  --color-pink: #e91e63;
+  --color-purple: #6a1b9a;
+  --color-purple-light: #9c27b0;
+  --color-white: #ffffff;
+  --color-white-soft: rgba(255, 255, 255, 0.85);
+  --gradient-brand: linear-gradient(135deg, var(--color-orange), var(--color-pink));
+  --gradient-bg: radial-gradient(ellipse at top, #2d1052 0%, var(--color-bg) 50%, var(--color-bg-dark) 100%);
+  --font-family: 'Poppins', sans-serif;
+}
+
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 16px;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  font-family: var(--font-family);
+  background: var(--gradient-bg);
+  background-attachment: fixed;
+  color: var(--color-white);
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+#root {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
